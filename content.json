@@ -11,7 +11,183 @@
       "video": ""
     }
   ],
-  "gallery": [],
+  "gallery": [
+    {
+      "type": "image",
+      "url": "/photo-zjmlee-thuyet-trinh.webp",
+      "title": "Thuyết trình và chia sẻ",
+      "desc": "Học tập & hoạt động · Khoảnh khắc chia sẻ trước mọi người."
+    },
+    {
+      "type": "image",
+      "url": "/photo-zjmlee-phat-bieu.webp",
+      "title": "Kỹ năng thuyết trình",
+      "desc": "Học tập & hoạt động · Tự tin trình bày và trao đổi ý tưởng."
+    },
+    {
+      "type": "image",
+      "url": "/photo-zjmlee-ghi-chep.webp",
+      "title": "Tập trung học tập",
+      "desc": "Học tập & hoạt động · Ghi chép trong một buổi học."
+    },
+    {
+      "type": "image",
+      "url": "/photo-zjmlee-thuc-hanh.webp",
+      "title": "Học hỏi qua thực hành",
+      "desc": "Học tập & hoạt động · Một khoảnh khắc tập trung làm việc."
+    },
+    {
+      "type": "image",
+      "url": "/photo-zjmlee-nhan-chung-nhan.webp",
+      "title": "Khoảnh khắc nhận chứng nhận",
+      "desc": "Học tập & hoạt động · Lưu giữ dấu mốc trong hành trình học hỏi."
+    },
+    {
+      "type": "image",
+      "url": "/photo-zjmlee-buoi-hoc.webp",
+      "title": "Cùng nhau học hỏi",
+      "desc": "Học tập & hoạt động · Không khí của một buổi sinh hoạt, học tập."
+    },
+    {
+      "type": "image",
+      "url": "/photo-zjmlee-chan-dung-dem.webp",
+      "title": "Chân dung về đêm",
+      "desc": "Cuộc sống · Một khoảnh khắc trong thành phố."
+    },
+    {
+      "type": "image",
+      "url": "/photo-zjmlee-doc-sach.webp",
+      "title": "Những giờ đọc sách",
+      "desc": "Cuộc sống · Thời gian dành cho việc đọc và khám phá."
+    },
+    {
+      "type": "image",
+      "url": "/photo-zjmlee-quan-ca-phe.webp",
+      "title": "Một buổi cà phê",
+      "desc": "Cuộc sống · Khoảnh khắc đời thường."
+    },
+    {
+      "type": "image",
+      "url": "/photo-zjmlee-chan-dung.webp",
+      "title": "Góc nhìn cá nhân",
+      "desc": "Cuộc sống · Một bức ảnh chân dung thường ngày."
+    },
+    {
+      "type": "image",
+      "url": "/photo-zjmlee-chuyen-di.webp",
+      "title": "Ghi lại hành trình",
+      "desc": "Cuộc sống · Một khoảnh khắc trên đường đi."
+    },
+    {
+      "type": "image",
+      "url": "/photo-zjmlee-bao-tang.webp",
+      "title": "Khám phá không gian trưng bày",
+      "desc": "Cuộc sống · Một lần ghé thăm không gian trưng bày."
+    },
+    {
+      "type": "image",
+      "url": "/photo-zjmlee-pho.webp",
+      "title": "Dạo phố",
+      "desc": "Cuộc sống · Góc phố xanh và những bước chân."
+    },
+    {
+      "type": "image",
+      "url": "/photo-zjmlee-chan-troi.webp",
+      "title": "Hướng về chân trời",
+      "desc": "Du lịch & khám phá · Tận hưởng thiên nhiên và những khoảng lặng."
+    },
+    {
+      "type": "image",
+      "url": "/photo-zjmlee-nui-doi.webp",
+      "title": "Giữa núi đồi",
+      "desc": "Du lịch & khám phá · Khung cảnh núi đồi rộng mở."
+    },
+    {
+      "type": "image",
+      "url": "/photo-zjmlee-non-nuoc.webp",
+      "title": "Non nước",
+      "desc": "Du lịch & khám phá · Khoảnh khắc bên mặt nước và núi đá."
+    },
+    {
+      "type": "image",
+      "url": "/photo-zjmlee-canh-dong.webp",
+      "title": "Cánh đồng xanh",
+      "desc": "Du lịch & khám phá · Giữa không gian thiên nhiên rực rỡ."
+    },
+    {
+      "type": "image",
+      "url": "/photo-zjmlee-rung-xanh.webp",
+      "title": "Khám phá rừng xanh",
+      "desc": "Du lịch & khám phá · Một góc thiên nhiên xanh mát."
+    },
+    {
+      "type": "image",
+      "url": "/photo-zjmlee-bau-troi.webp",
+      "title": "Dưới bầu trời rộng",
+      "desc": "Du lịch & khám phá · Bầu trời và cảnh quan trên đường đi."
+    },
+    {
+      "type": "image",
+      "url": "/photo-zjmlee-kien-truc.webp",
+      "title": "Khám phá kiến trúc",
+      "desc": "Du lịch & khám phá · Một công trình kiến trúc giàu chi tiết."
+    },
+    {
+      "type": "image",
+      "url": "/photo-zjmlee-doi-xanh.webp",
+      "title": "Trên đồi xanh",
+      "desc": "Du lịch & khám phá · Tận hưởng không khí trong lành."
+    },
+    {
+      "type": "image",
+      "url": "/photo-zjmlee-thac-nuoc.webp",
+      "title": "Bên dòng thác",
+      "desc": "Du lịch & khám phá · Khám phá cảnh quan tự nhiên."
+    },
+    {
+      "type": "image",
+      "url": "/photo-zjmlee-co-viet-nam.webp",
+      "title": "Dưới lá cờ Việt Nam",
+      "desc": "Du lịch & khám phá · Khoảnh khắc giữa núi non."
+    },
+    {
+      "type": "image",
+      "url": "/photo-zjmlee-van-hoa.webp",
+      "title": "Sắc màu văn hóa",
+      "desc": "Du lịch & khám phá · Khám phá cảnh quan và trang phục truyền thống."
+    },
+    {
+      "type": "image",
+      "url": "/photo-zjmlee-suoi-da.webp",
+      "title": "Bên dòng suối",
+      "desc": "Du lịch & khám phá · Thiên nhiên, đá và dòng nước."
+    },
+    {
+      "type": "image",
+      "url": "/photo-zjmlee-cot-moc.webp",
+      "title": "Dấu mốc chuyến đi",
+      "desc": "Du lịch & khám phá · Lưu giữ một điểm dừng chân trên hành trình."
+    },
+    {
+      "type": "image",
+      "url": "/photo-zjmlee-cao-nguyen.webp",
+      "title": "Một ngày trên cao nguyên",
+      "desc": "Du lịch & khám phá · Khung cảnh đá và núi trong chuyến đi."
+    },
+    {
+      "type": "image",
+      "url": "/photo-zjmlee-su-kien.webp",
+      "title": "Không khí sự kiện",
+      "desc": "Học tập & hoạt động · Gặp gỡ và trải nghiệm trong một sự kiện."
+    },
+    {
+      "type": "image",
+      "url": "/photo-zjmlee-khong-gian.webp",
+      "title": "Không gian kiến trúc",
+      "desc": "Du lịch & khám phá · Khám phá một góc kiến trúc hiện đại."
+    }
+  ],
+  "photoCollectionVersion": 20261210,
   "design": {
     "brand": "ZjmLee",
     "subtitle": "Lê Nhật Minh",
@@ -71,85 +247,7 @@
     ],
     "text": {},
     "seo": {},
-    "detail": {
-      "portfolio.html": {
-        "5.0.1:t0": {
-          "base": "Minh chứng có thể truy cập",
-          "value": "Dự án đã thực hiện"
-        },
-        "5.0.2:evidence": {
-          "base": "[{\"title\":\"Website Nhạc Cụ Tất Thắng ↗\",\"desc\":\"Website, danh mục, nội dung và dịch vụ.\",\"source\":\"nhaccutatthang.com\",\"url\":\"https://nhaccutatthang.com/\"},{\"title\":\"Facebook Victoria Music ↗\",\"desc\":\"Fanpage do tác giả cung cấp; chưa xác minh từng bài đăng.\",\"source\":\"www.facebook.com\",\"url\":\"https://www.facebook.com/victoriamusic25\"},{\"title\":\"Zalo Official Account ↗\",\"desc\":\"Kênh Nhạc cụ Tất Thắng Victoria.\",\"source\":\"zalo.me\",\"url\":\"https://zalo.me/victoriamusic\"},{\"title\":\"Trang dịch vụ & điểm chạm ↗\",\"desc\":\"Công khai đường dẫn Zalo OA và Fanpage.\",\"source\":\"nhaccutatthang.com\",\"url\":\"https://nhaccutatthang.com/pages/sua-chua-va-bao-duong-nhac-cu\"}]",
-          "value": [
-            {
-              "title": "Website Nhạc Cụ Tất Thắng ↗",
-              "desc": "Website, danh mục, nội dung và dịch vụ.",
-              "source": "nhaccutatthang.com",
-              "url": "https://nhaccutatthang.com/"
-            },
-            {
-              "title": "Facebook Victoria Music ↗",
-              "desc": "Fanpage do tác giả cung cấp; chưa xác minh từng bài đăng.",
-              "source": "www.facebook.com",
-              "url": "https://www.facebook.com/victoriamusic25"
-            },
-            {
-              "title": "Zalo Official Account ↗",
-              "desc": "Kênh Nhạc cụ Tất Thắng Victoria.",
-              "source": "zalo.me",
-              "url": "https://zalo.me/victoriamusic"
-            },
-            {
-              "title": "Shopee, Tiktok Shop",
-              "desc": "Thương mại điện tử Shopee, Tiktok Shop",
-              "source": "https://shopee.vn",
-              "url": "https://shopee.vn/sonatelle"
-            }
-          ]
-        },
-        "5.0.4:t0": {
-          "base": "Nguồn chỉ số và phạm vi trách nhiệm: CV TopCV của Lê Nhật Minh, cập nhật 10/12/2026, cùng mô tả dự án của tác giả. Các liên kết công khai chứng minh sự tồn tại và nội dung kênh, không xác nhận độc lập quyền tác giả, kết quả quảng cáo hoặc doanh thu. Không sử dụng số liệu tuyệt đối về doanh thu/ngân sách chưa được phép công bố.",
-          "value": ""
-        }
-      },
-      "portfolio-website-seo.html": {
-        "2.0.0.5:t0": {
-          "base": "Minh chứng công khai",
-          "value": "Dự án đã hoàn thành"
-        },
-        "2.0.0.6:evidence": {
-          "base": "[{\"title\":\"Website đang hoạt động ↗\",\"desc\":\"Cấu trúc danh mục, tìm kiếm, sản phẩm và giỏ hàng.\",\"source\":\"nhaccutatthang.com\",\"url\":\"https://nhaccutatthang.com\"},{\"title\":\"Danh mục vĩ cầm ↗\",\"desc\":\"Ví dụ cấu trúc phân nhóm sản phẩm.\",\"source\":\"nhaccutatthang.com\",\"url\":\"https://nhaccutatthang.com/collections/vicam\"},{\"title\":\"Trang sản phẩm Epiphone DR-100 ↗\",\"desc\":\"Ví dụ trang sản phẩm thương mại điện tử.\",\"source\":\"nhaccutatthang.com\",\"url\":\"https://nhaccutatthang.com/products/dan-guitar-acoustic-epiphone-dr-100\"},{\"title\":\"Dịch vụ sửa chữa & bảo dưỡng ↗\",\"desc\":\"Ví dụ landing page dịch vụ, liên kết Zalo OA và Fanpage.\",\"source\":\"nhaccutatthang.com\",\"url\":\"https://nhaccutatthang.com/pages/sua-chua-va-bao-duong-nhac-cu\"}]",
-          "value": [
-            {
-              "title": "Website đang hoạt động ↗",
-              "desc": "Cấu trúc danh mục, tìm kiếm, sản phẩm và giỏ hàng.",
-              "source": "nhaccutatthang.com",
-              "url": "https://nhaccutatthang.com"
-            },
-            {
-              "title": "Danh mục sản phẩm ↗",
-              "desc": "Ví dụ cấu trúc phân nhóm sản phẩm.",
-              "source": "nhaccutatthang.com",
-              "url": "https://nhaccutatthang.com/collections/all"
-            },
-            {
-              "title": "Mô tả sản phẩm cụ thể ↗",
-              "desc": "Ví dụ trang mô tả sản phẩm cụ thể, thông số kỹ thuật, loại sản phẩm,...",
-              "source": "nhaccutatthang.com",
-              "url": "https://nhaccutatthang.com/products/dan-guitar-acoustic-epiphone-dr-100"
-            },
-            {
-              "title": "Dịch vụ sửa chữa & bảo dưỡng ↗",
-              "desc": "Ví dụ dịch vụ, liên kết Zalo OA và Fanpage.",
-              "source": "nhaccutatthang.com",
-              "url": "https://nhaccutatthang.com/pages/sua-chua-va-bao-duong-nhac-cu"
-            }
-          ]
-        },
-        "2.0.0.8.0:t0": {
-          "base": "Nguồn chỉ số và phạm vi trách nhiệm: CV TopCV của Lê Nhật Minh, cập nhật 10/12/2026, cùng mô tả dự án của tác giả. Các liên kết công khai chứng minh sự tồn tại và nội dung kênh, không xác nhận độc lập quyền tác giả, kết quả quảng cáo hoặc doanh thu. Không sử dụng số liệu tuyệt đối về doanh thu/ngân sách chưa được phép công bố.",
-          "value": ""
-        }
-      }
-    }
+    "detail": {},
+    "profileRevision": 20261210
   }
 }
