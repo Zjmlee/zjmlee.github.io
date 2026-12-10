@@ -7,9 +7,110 @@
       "category": "Thương hiệu cá nhân",
       "desc": "Tìm hiểu Lê Nhật Minh, hành trình học tập, làm việc và xây dựng thương hiệu cá nhân ZjmLee.",
       "cover": "/journal.svg",
-      "body": "<p>ZjmLee là thương hiệu cá nhân của Lê Nhật Minh, người làm việc trong lĩnh vực Sales &amp; Marketing, thương mại điện tử và quản lý vận hành kinh doanh tại Việt Nam.</p><h2>Hành trình học tập và làm việc</h2><p>Tôi tốt nghiệp ngành Quản trị dịch vụ du lịch và lữ hành tại Đại học Phương Đông năm 2022. Từ nền tảng du lịch, tôi từng bước phát triển sự nghiệp trong kinh doanh và Marketing.</p><h3>2021–2022: Nền tảng du lịch</h3><p>Tôi bắt đầu tìm hiểu thị trường, tư vấn khách hàng và tổ chức dịch vụ du lịch.</p><h3>2022–2023: Kinh doanh và Marketing</h3><p>Tại Travel Care, tôi có cơ hội điều hành tour, nghiên cứu thị trường và triển khai Marketing.</p><h3>2023 đến nay: Marketing và quản lý kinh doanh</h3><p>Tôi phát triển chuyên môn trong kinh doanh nhạc cụ, quản trị website, SEO, quảng cáo trực tuyến và thương mại điện tử.</p><h2>Về ZjmLee Blog</h2><p>Đây là nơi chia sẻ kiến thức, kinh nghiệm và góc nhìn cá nhân về Marketing, kinh doanh, công nghệ, du lịch và phát triển bản thân.</p><p>Không ngừng học hỏi. Không ngừng phát triển. Không ngừng tạo ra giá trị.</p><p><a href=\"/about.html\">Tìm hiểu thêm về tôi</a>.</p>",
+      "body": "<p>ZjmLee là thương hiệu cá nhân của Lê Nhật Minh, người làm việc trong lĩnh vực Sales &amp; Marketing, thương mại điện tử và quản lý vận hành kinh doanh tại Việt Nam.</p><h2>Hành trình học tập và làm việc</h2><p>Tôi tốt nghiệp ngành Quản trị dịch vụ du lịch và lữ hành tại Đại học Phương Đông năm 2022. Từ nền tảng du lịch, tôi từng bước phát triển sự nghiệp trong kinh doanh và Marketing.</p><h3>2021–2022: Nền tảng du lịch</h3><p>Tôi bắt đầu tìm hiểu thị trường, tư vấn khách hàng và tổ chức dịch vụ du lịch.</p><h3>2022–2023: Kinh doanh và Marketing</h3><p>Tại Travel Care, tôi có cơ hội điều hành tour, nghiên cứu thị trường và triển khai Marketing.</p><h3>2023 đến nay: Marketing và quản lý kinh doanh</h3><p>Tôi phát triển chuyên môn trong kinh doanh nhạc cụ, quản trị website, SEO, quảng cáo trực tuyến và thương mại điện tử.</p><h2>Về ZjmLee Blog</h2><p>Đây là nơi chia sẻ kiến thức, kinh nghiệm và góc nhìn cá nhân về Marketing, kinh doanh, công nghệ, du lịch và phát triển bản thân.</p><p>Không ngừng học hỏi. Không ngừng phát triển. Không ngừng tạo ra giá trị.</p><p><a href=\"/about.html\" rel=\"noopener noreferrer\">Tìm hiểu thêm về tôi</a>.</p>",
       "video": ""
     }
   ],
-  "gallery": []
+  "gallery": [],
+  "design": {
+    "brand": "ZjmLee",
+    "subtitle": "Lê Nhật Minh",
+    "primary": "#7550ff",
+    "accent": "#36e2d4",
+    "bg": "#090914",
+    "font": "sans",
+    "banner": "",
+    "logo": "",
+    "order": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "hidden": [],
+    "menu": [
+      {
+        "url": "/",
+        "label": "Trang chủ",
+        "visible": true
+      },
+      {
+        "url": "/about.html",
+        "label": "Giới thiệu",
+        "visible": true
+      },
+      {
+        "url": "/experience.html",
+        "label": "Kinh nghiệm",
+        "visible": true
+      },
+      {
+        "url": "/portfolio.html",
+        "label": "Portfolio",
+        "visible": true
+      },
+      {
+        "url": "/blog.html",
+        "label": "Blog",
+        "visible": true
+      },
+      {
+        "url": "/gallery.html",
+        "label": "Thư viện",
+        "visible": true
+      },
+      {
+        "url": "/contact.html",
+        "label": "Liên hệ",
+        "visible": true
+      }
+    ],
+    "text": {},
+    "seo": {},
+    "detail": {
+      "portfolio.html": {
+        "5.0.1:t0": {
+          "base": "Minh chứng có thể truy cập",
+          "value": "Dự án đã thực hiện"
+        },
+        "5.0.2:evidence": {
+          "base": "[{\"title\":\"Website Nhạc Cụ Tất Thắng ↗\",\"desc\":\"Website, danh mục, nội dung và dịch vụ.\",\"source\":\"nhaccutatthang.com\",\"url\":\"https://nhaccutatthang.com/\"},{\"title\":\"Facebook Victoria Music ↗\",\"desc\":\"Fanpage do tác giả cung cấp; chưa xác minh từng bài đăng.\",\"source\":\"www.facebook.com\",\"url\":\"https://www.facebook.com/victoriamusic25\"},{\"title\":\"Zalo Official Account ↗\",\"desc\":\"Kênh Nhạc cụ Tất Thắng Victoria.\",\"source\":\"zalo.me\",\"url\":\"https://zalo.me/victoriamusic\"},{\"title\":\"Trang dịch vụ & điểm chạm ↗\",\"desc\":\"Công khai đường dẫn Zalo OA và Fanpage.\",\"source\":\"nhaccutatthang.com\",\"url\":\"https://nhaccutatthang.com/pages/sua-chua-va-bao-duong-nhac-cu\"}]",
+          "value": [
+            {
+              "title": "Website Nhạc Cụ Tất Thắng ↗",
+              "desc": "Website, danh mục, nội dung và dịch vụ.",
+              "source": "nhaccutatthang.com",
+              "url": "https://nhaccutatthang.com/"
+            },
+            {
+              "title": "Facebook Victoria Music ↗",
+              "desc": "Fanpage do tác giả cung cấp; chưa xác minh từng bài đăng.",
+              "source": "www.facebook.com",
+              "url": "https://www.facebook.com/victoriamusic25"
+            },
+            {
+              "title": "Zalo Official Account ↗",
+              "desc": "Kênh Nhạc cụ Tất Thắng Victoria.",
+              "source": "zalo.me",
+              "url": "https://zalo.me/victoriamusic"
+            },
+            {
+              "title": "Shopee, Tiktok Shop",
+              "desc": "Thương mại điện tử Shopee, Tiktok Shop",
+              "source": "https://shopee.vn",
+              "url": "https://shopee.vn/sonatelle"
+            }
+          ]
+        },
+        "5.0.4:t0": {
+          "base": "Nguồn chỉ số và phạm vi trách nhiệm: CV TopCV của Lê Nhật Minh, cập nhật 10/12/2026, cùng mô tả dự án của tác giả. Các liên kết công khai chứng minh sự tồn tại và nội dung kênh, không xác nhận độc lập quyền tác giả, kết quả quảng cáo hoặc doanh thu. Không sử dụng số liệu tuyệt đối về doanh thu/ngân sách chưa được phép công bố.",
+          "value": ""
+        }
+      }
+    }
+  }
 }
