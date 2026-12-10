@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /admin.html
+Disallow: /content.json
+Sitemap: https://zjmlee.github.io/sitemap.xml
