@@ -110,6 +110,45 @@
           "base": "Nguồn chỉ số và phạm vi trách nhiệm: CV TopCV của Lê Nhật Minh, cập nhật 10/12/2026, cùng mô tả dự án của tác giả. Các liên kết công khai chứng minh sự tồn tại và nội dung kênh, không xác nhận độc lập quyền tác giả, kết quả quảng cáo hoặc doanh thu. Không sử dụng số liệu tuyệt đối về doanh thu/ngân sách chưa được phép công bố.",
           "value": ""
         }
+      },
+      "portfolio-website-seo.html": {
+        "2.0.0.5:t0": {
+          "base": "Minh chứng công khai",
+          "value": "Dự án đã hoàn thành"
+        },
+        "2.0.0.6:evidence": {
+          "base": "[{\"title\":\"Website đang hoạt động ↗\",\"desc\":\"Cấu trúc danh mục, tìm kiếm, sản phẩm và giỏ hàng.\",\"source\":\"nhaccutatthang.com\",\"url\":\"https://nhaccutatthang.com\"},{\"title\":\"Danh mục vĩ cầm ↗\",\"desc\":\"Ví dụ cấu trúc phân nhóm sản phẩm.\",\"source\":\"nhaccutatthang.com\",\"url\":\"https://nhaccutatthang.com/collections/vicam\"},{\"title\":\"Trang sản phẩm Epiphone DR-100 ↗\",\"desc\":\"Ví dụ trang sản phẩm thương mại điện tử.\",\"source\":\"nhaccutatthang.com\",\"url\":\"https://nhaccutatthang.com/products/dan-guitar-acoustic-epiphone-dr-100\"},{\"title\":\"Dịch vụ sửa chữa & bảo dưỡng ↗\",\"desc\":\"Ví dụ landing page dịch vụ, liên kết Zalo OA và Fanpage.\",\"source\":\"nhaccutatthang.com\",\"url\":\"https://nhaccutatthang.com/pages/sua-chua-va-bao-duong-nhac-cu\"}]",
+          "value": [
+            {
+              "title": "Website đang hoạt động ↗",
+              "desc": "Cấu trúc danh mục, tìm kiếm, sản phẩm và giỏ hàng.",
+              "source": "nhaccutatthang.com",
+              "url": "https://nhaccutatthang.com"
+            },
+            {
+              "title": "Danh mục sản phẩm ↗",
+              "desc": "Ví dụ cấu trúc phân nhóm sản phẩm.",
+              "source": "nhaccutatthang.com",
+              "url": "https://nhaccutatthang.com/collections/all"
+            },
+            {
+              "title": "Mô tả sản phẩm cụ thể ↗",
+              "desc": "Ví dụ trang mô tả sản phẩm cụ thể, thông số kỹ thuật, loại sản phẩm,...",
+              "source": "nhaccutatthang.com",
+              "url": "https://nhaccutatthang.com/products/dan-guitar-acoustic-epiphone-dr-100"
+            },
+            {
+              "title": "Dịch vụ sửa chữa & bảo dưỡng ↗",
+              "desc": "Ví dụ dịch vụ, liên kết Zalo OA và Fanpage.",
+              "source": "nhaccutatthang.com",
+              "url": "https://nhaccutatthang.com/pages/sua-chua-va-bao-duong-nhac-cu"
+            }
+          ]
+        },
+        "2.0.0.8.0:t0": {
+          "base": "Nguồn chỉ số và phạm vi trách nhiệm: CV TopCV của Lê Nhật Minh, cập nhật 10/12/2026, cùng mô tả dự án của tác giả. Các liên kết công khai chứng minh sự tồn tại và nội dung kênh, không xác nhận độc lập quyền tác giả, kết quả quảng cáo hoặc doanh thu. Không sử dụng số liệu tuyệt đối về doanh thu/ngân sách chưa được phép công bố.",
+          "value": ""
+        }
       }
     }
   }
